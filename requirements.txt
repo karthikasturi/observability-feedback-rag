@@ -1,0 +1,12 @@
+# Requirements for Observability Feedback RAG Pipeline
+# Install with: pip install -r requirements.txt
+
+# Vector store
+chromadb==1.3.5
+
+# OpenAI for embeddings
+openai==2.8.1
+
+# Utilities
+python-dotenv==1.2.1
+numpy==2.3.5
